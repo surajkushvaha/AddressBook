@@ -15,7 +15,7 @@
             <asp:Label ID="lblErrMsg" runat="server"
                 EnableViewState="False" Visible="False"></asp:Label>
         </asp:Panel>
-        <div class="text-left">
+        <div class="text-start">
             <asp:GridView ID="gvContactCategory" runat="server" OnRowCommand="gvContactCategory_RowCommand">
                 <Columns>
                     <asp:TemplateField HeaderText="Delete">
