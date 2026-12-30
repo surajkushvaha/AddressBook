@@ -17,7 +17,7 @@
             <asp:Label ID="lblErrMsg" runat="server"
                 EnableViewState="False" Visible="False"></asp:Label>
         </asp:Panel>
-        <div class="text-left">
+        <div class="text-start">
 
             <asp:GridView ID="gvContact" runat="server" SkinID="resTable" OnRowCommand="gvContact_RowCommand">
                 <Columns>
